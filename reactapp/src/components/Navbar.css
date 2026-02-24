@@ -1,0 +1,215 @@
+/* Navbar */
+nav {
+    background: linear-gradient(135deg, #222831, #393e46);
+    padding: 0.75rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+}
+
+nav ul li {
+    display: inline-flex;
+    align-items: center;
+}
+
+nav ul li a,
+nav ul li button {
+    color: #eeeeee;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+nav ul li a:hover,
+nav ul li button:hover {
+    background: #00adb5;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 173, 181, 0.35);
+}
+
+/* Highlight active link */
+nav ul li a.active {
+    background: #00adb5;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 173, 181, 0.3);
+}
+
+/* Page background */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Form container */
+.form-container {
+    background: #fff;
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: 14px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+    max-width: 850px;
+    width: 92%;
+    transition: all 0.3s ease;
+}
+
+.form-container:hover {
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    font-size: 1.6rem;
+}
+
+/* Form fields */
+form div {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    font-size: 15px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #00adb5;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 6px rgba(0, 173, 181, 0.4);
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #00adb5, #0097a7);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    display: inline-block;
+    width: 100%;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0097a7, #007f85);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 173, 181, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background: linear-gradient(135deg, #00adb5, #0097a7);
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Messages */
+.success {
+    color: #059669;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8rem;
+    }
+
+    nav ul li a,
+    nav ul li button {
+        width: 100%;
+        text-align: left;
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+    }
+
+    .form-container {
+        padding: 1.5rem;
+        margin: 1rem;
+        max-width: 100%;
+    }
+}
